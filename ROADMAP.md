@@ -3,13 +3,32 @@
 What's coming next for Coastward. Plans can change, especially with your feedback from the
 playtests. Order: **Now → Next → Later**.
 
-**Already in the game:** generated worlds of eight kinds, about 40 buildings and full production chains,
+**Already in the game:** generated worlds of eight kinds, about 70 buildings and over 50 goods in full production chains,
 house tiers, ships and trade routes, villages, military and warships, pirates and natives,
 computer opponents, disasters and quests, online multiplayer with friends, lobbies and
 diplomacy, mods, cloud saves, a tutorial, sound and music, and versions for browser,
 Windows, Linux and Android.
 
 ---
+
+## ✅ New in 0.25: Deeper production
+
+- **Kinds of food:** fish, bread, meat, cheese, beer and maize. People eat a little of each
+  kind they get, and the higher classes want more kinds
+- **Building materials:** planks from a sawmill, bricks and glass from clay by the rivers and
+  sand, barrels for the fisheries; houses need them to move up
+- **Fuel:** charcoal and peat for the kilns and furnaces, and firewood for the houses in the
+  cold
+- **The north's riches:** furs and fur coats, whale oil and candles to light the workshops
+  (they work faster), tar from the forests
+- **Ships' goods:** hemp and rope, and the big ships built of planks, rope, tar and cloth
+- **War goods:** horses, muskets, cannons, and gunpowder from sulphur and saltpetre (careful:
+  a powder mill blows up in a fire)
+- **Silver and special places:** silver from rare deposits for the Aristocrats' silverware,
+  and on every world a gold mountain, a deep harbour and a fertile delta worth settling for
+- **What the natives teach:** make friends with a native village by trading and bringing
+  gifts, and it teaches you something only it knows
+- **Balanced** on every difficulty, and the build menu shows what you've unlocked
 
 ## ✅ New in 0.24: Kinds of worlds
 
@@ -49,26 +68,12 @@ Windows, Linux and Android.
 ## 🔨 Now: Playtest & polish
 
 - **Playtests with the community:** your feedback decides what gets tuned first
-- **Balancing** for every difficulty level (costs, production speeds, how fast towns grow)
+- **Balancing** the new production chains as you play them
 - **Bug hunt:** fixing everything you report
 - **Smarter computer players late in the game:** spending their gold on the luxuries
   their richest towns need, founding more colonies, building bigger economies
 - ✅ *Done:* big performance boost on large maps and in long games (much smoother with
   many players)
-
-## 🏭 Next: Deeper production
-
-More to make and more to plan for (ideas being weighed, your wishes welcome):
-
-- **Different kinds of food:** fish, bread and meat as their own goods, and new ones like
-  cheese, fruit or beer, with variety making people happier
-- **Firewood and fuel:** houses that need firewood to get through a cold winter, charcoal
-  for the smelters
-- **Weapons and army supplies:** muskets, cannons, gunpowder and horses, ready for the
-  military update
-- **Rare goods:** rare deposits like silver and pearls, worth sailing for (or fighting over)
-- **New materials and choices:** bricks, glass and more, and raw goods that can become
-  one product or another
 
 ## ⚔️ Next: Military depth
 

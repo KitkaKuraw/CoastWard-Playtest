@@ -22,8 +22,9 @@ by sea and defend your coast. Play alone against computer opponents or with frie
   the frozen north, a river delta, a chain of volcanoes, land only and more): rivers and
   lakes, mountains, all four climates and their dangers (eruptions, hurricanes, spring
   floods), with fog of war to explore
-- **Build and grow:** about 40 buildings, production chains from wood and fish to cloth, rum
-  and jewellery, and houses that move up through the tiers as their needs are met
+- **Build and grow:** about 70 buildings and over 50 goods, production chains from wood and
+  fish to bricks, glass, fur coats, rum, silverware and gunpowder, kinds of food, and houses
+  that move up through the tiers as their needs are met
 - **Ships and trade:** trade routes between your settlements, a free trader to buy from
   and sell to, villages inland linked by roads and rivers
 - **Military:** soldiers, cavalry, siege engines, warships, walls and towers. Defend
