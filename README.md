@@ -23,8 +23,9 @@ by sea and defend your coast. Play alone against computer opponents or with frie
   lakes, mountains, all four climates and their dangers (eruptions, hurricanes, spring
   floods), with fog of war to explore
 - **Build and grow:** about 70 buildings and over 50 goods, production chains from wood and
-  fish to bricks, glass, fur coats, rum, silverware and gunpowder, kinds of food, and houses
-  that move up through the tiers as their needs are met
+  fish to bricks, glass, fur coats, coffee, silverware and gunpowder, kinds of food, and houses
+  that move up through the tiers as their needs are met, with builders at work
+- **Titles:** rise from knight to duke, each title with a bonus of your choice
 - **Ships and trade:** trade routes between your settlements, a free trader to buy from
   and sell to, villages inland linked by roads and rivers
 - **Military:** soldiers, cavalry, siege engines, warships, walls and towers. Defend

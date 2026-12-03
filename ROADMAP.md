@@ -4,12 +4,28 @@ What's coming next for Coastward. Plans can change, especially with your feedbac
 playtests. Order: **Now → Next → Later**.
 
 **Already in the game:** generated worlds of eight kinds, about 70 buildings and over 50 goods in full production chains,
-house tiers, ships and trade routes, villages, military and warships, pirates and natives,
+house tiers and titles, ships and trade routes, villages, military and warships, pirates and natives,
 computer opponents, disasters and quests, online multiplayer with friends, lobbies and
 diplomacy, mods, cloud saves, a tutorial, sound and music, and versions for browser,
 Windows, Linux and Android.
 
 ---
+
+## ✅ New in 0.26: The population update
+
+- **A game that takes its time:** moving up and the military are things you work towards
+- **Moving up is building work:** scaffolding goes up, a carrier brings the materials and
+  builders work on the house, longer at each class up; its people stay meanwhile
+- **Bigger milestones:** buildings unlock at about twice as many residents, and stay unlocked
+  for good
+- **The military opens at a set time,** from minute 15 on Brutal to minute 40 in Baby mode,
+  and pirates and warlords come after it
+- **The guild hall:** workshops in its reach work faster
+- **Coffee and the coffee house** for Merchants and Aristocrats
+- **Titles:** buy a knighthood, a barony, a county and a duchy, each with a bonus you pick
+  (better sails, lower upkeep, fertile grants…)
+- **Luxuries for the middle classes:** Citizens come to enjoy spices and rum, Merchants cocoa
+  and wine, and pay more taxes for them
 
 ## ✅ New in 0.25: Deeper production
 
@@ -68,7 +84,7 @@ Windows, Linux and Android.
 ## 🔨 Now: Playtest & polish
 
 - **Playtests with the community:** your feedback decides what gets tuned first
-- **Balancing** the new production chains as you play them
+- **Balancing** the new pace and production chains as you play them
 - **Bug hunt:** fixing everything you report
 - **Smarter computer players late in the game:** spending their gold on the luxuries
   their richest towns need, founding more colonies, building bigger economies
