@@ -4,12 +4,38 @@ What's coming next for Coastward. Plans can change, especially with your feedbac
 playtests. Order: **Now → Next → Later**.
 
 **Already in the game:** generated worlds of eight kinds, about 70 buildings and over 50 goods in full production chains,
-house tiers and titles, ships and trade routes, villages, military and warships, pirates and natives,
+house tiers and titles, ships and trade routes, wind, storms, tides and finds at sea, villages, military and warships, pirates and natives,
 computer opponents, disasters and quests, online multiplayer with friends, lobbies and
 diplomacy, mods, cloud saves, a tutorial, sound and music, and versions for browser,
 Windows, Linux and Android.
 
 ---
+
+## ✅ New in 0.27: The sea update
+
+- **Fish that move:** every catch takes fish from a shoal, so fishing grounds fished hard run
+  thin and fill again when left alone; the shoals drift along the coast, and a fishing boat
+  rows out from each fishery
+- **Herring busses:** small ships that take barrels to the shoals beyond your fisheries' reach
+  and bring the fish home
+- **The harbour grows with your town:** a jetty, a pier, a stone quay, docks and a grand quay,
+  one for each class your town reaches. The free trader trades more there, ships are mended
+  at the quay and safe from storms; **the dry dock** mends them faster still
+- **Wind and currents:** one wind for the world, turning now and then, shown by a weather vane.
+  Ships sail faster with it behind them and slower into it, sails turn to it, currents on the
+  open sea speed ships along; mills grind faster on a windy coast
+- **Storms you see coming:** fronts that cross the sea with the wind, on the map and the
+  minimap, with a warning a minute ahead. Ships caught in one are damaged and blown off course;
+  ships on a trade route wait in port
+- **Wrecks and salvage:** a sunk ship leaves a wreck with part of its cargo to bring up, and a
+  few old treasure wrecks lie far out at sea
+- **Reefs and lighthouses:** rocks in the shallows, unknown until your ships see them;
+  **the lighthouse** shows the reefs round it, makes them safe and draws the free trader
+- **Charts and discovery:** casks of gold and rare goods drift on the unknown sea, small islands
+  hide silver, sulphur or a native village; send a ship to explore. **The chart maker** draws
+  what your ships have seen into charts, to sell or give to another player
+- **Tides:** the sea goes out and comes in every 6 minutes; at low tide the shallows by flat
+  coasts fall dry as mudflats, where **the shell gatherer** gathers shellfish
 
 ## ✅ New in 0.26: The population update
 
@@ -84,7 +110,7 @@ Windows, Linux and Android.
 ## 🔨 Now: Playtest & polish
 
 - **Playtests with the community:** your feedback decides what gets tuned first
-- **Balancing** the new pace and production chains as you play them
+- **Balancing** the sea, the pace and the production chains as you play them
 - **Bug hunt:** fixing everything you report
 - **Smarter computer players late in the game:** spending their gold on the luxuries
   their richest towns need, founding more colonies, building bigger economies

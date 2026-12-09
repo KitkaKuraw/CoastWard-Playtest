@@ -28,6 +28,9 @@ by sea and defend your coast. Play alone against computer opponents or with frie
 - **Titles:** rise from knight to duke, each title with a bonus of your choice
 - **Ships and trade:** trade routes between your settlements, a free trader to buy from
   and sell to, villages inland linked by roads and rivers
+- **A living sea:** wind and currents, storms you see coming, tides and mudflats, fish that
+  run thin and move on, a harbour that grows with your town, reefs and lighthouses, wrecks to
+  salvage and finds out at sea to explore for
 - **Military:** soldiers, cavalry, siege engines, warships, walls and towers. Defend
   against pirates or conquer rival towns
 - **Computer opponents** with their own personalities: builders, traders and warlords
