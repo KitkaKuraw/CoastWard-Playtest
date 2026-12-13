@@ -4,12 +4,33 @@ What's coming next for Coastward. Plans can change, especially with your feedbac
 playtests. Order: **Now → Next → Later**.
 
 **Already in the game:** generated worlds of eight kinds, about 70 buildings and over 50 goods in full production chains,
-house tiers and titles, ships and trade routes, wind, storms, tides and finds at sea, villages, military and warships, pirates and natives,
+house tiers and titles, ships and trade routes, free ports, contracts, trade fairs and company charters, a merchant family, wind, storms, tides and finds at sea, villages, military and warships, pirates and natives,
 computer opponents, disasters and quests, online multiplayer with friends, lobbies and
 diplomacy, mods, cloud saves, a tutorial, sound and music, and versions for browser,
 Windows, Linux and Android.
 
 ---
+
+## ✅ New in 0.28: The trade update
+
+- **Prices that wander:** every good's price rises and falls over the game, and news now and
+  then makes one scarce or plentiful for a while; the trade window shows why. A coffee house
+  hears the news early
+- **Free ports:** small towns of the free traders, each in another climate, that pay well for
+  the goods they want and sell their own land's cheaply; trade there by ship, by hand or on a
+  route
+- **Contracts and a good name:** the ports, the native villages and other players post
+  contracts to bring goods by ship; each one kept raises your name at that port, for better
+  prices, its rare goods and a safe harbour. Post your own too
+- **Company charters:** pick a company before the game, each with a bonus and a price: the
+  Crown, the Fishing Company, the Spice Traders, the Whalers or the Free City
+- **Trade fairs:** every 40 minutes a great fair at a free port pays twice the value for a few
+  goods and sells its rare goods to everyone
+- **The trading house:** a harbour building whose merchant ship sails between the free ports
+  by itself, buying cheap and selling dear for you
+- **A merchant family:** each new class of residents brings a new generation, an heir with a
+  gift picked from three; marriages between players; and an album of your games on the title
+  screen
 
 ## ✅ New in 0.27: The sea update
 
@@ -110,7 +131,7 @@ Windows, Linux and Android.
 ## 🔨 Now: Playtest & polish
 
 - **Playtests with the community:** your feedback decides what gets tuned first
-- **Balancing** the sea, the pace and the production chains as you play them
+- **Balancing** trade, the sea, the pace and the production chains as you play them
 - **Bug hunt:** fixing everything you report
 - **Smarter computer players late in the game:** spending their gold on the luxuries
   their richest towns need, founding more colonies, building bigger economies

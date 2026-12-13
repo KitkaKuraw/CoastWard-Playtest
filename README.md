@@ -27,7 +27,11 @@ by sea and defend your coast. Play alone against computer opponents or with frie
   that move up through the tiers as their needs are met, with builders at work
 - **Titles:** rise from knight to duke, each title with a bonus of your choice
 - **Ships and trade:** trade routes between your settlements, a free trader to buy from
-  and sell to, villages inland linked by roads and rivers
+  and sell to, villages inland linked by roads and rivers, prices that rise and fall, free
+  ports to sail to, contracts that win you a good name, trade fairs, company charters and a
+  trading house with a ship of its own
+- **A merchant family:** heirs with gifts for each generation, marriages between players,
+  and an album of the games you played
 - **A living sea:** wind and currents, storms you see coming, tides and mudflats, fish that
   run thin and move on, a harbour that grows with your town, reefs and lighthouses, wrecks to
   salvage and finds out at sea to explore for
